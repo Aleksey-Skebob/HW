@@ -1,0 +1,360 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+
+button,
+[role="button"],
+label,
+summary,
+select {
+    cursor: pointer;
+}
+
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+ul,
+ol {
+    list-style: none;
+}
+
+/* Tables default to separated borders with spacing between cells.
+   For any custom table design, you'll want to collapse the borders. */
+table {
+    border-collapse: collapse;
+}
+
+/* Browsers apply bold to <th> elements.
+   Boldness in tables should be controlled by your design system. */
+th {
+    font-weight: inherit;
+}
+
+/* Fieldsets have a surprise border and padding that most UIs don't want. */
+fieldset {
+    border: none;
+    padding: 0;
+}
+
+/* More of a normalization, but these are inconsistently styled in some browsers. */
+sub,
+sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+}
+
+sub {
+    bottom: -0.25em;
+}
+
+sup {
+    top: -0.5em;
+}
+
+/* Ensures monospace elements render at the same size as surrounding text. */
+pre,
+code,
+kbd,
+samp {
+    font-family: monospace;
+    font-size: inherit;
+}
+
+/* Browser-generated quotation marks are rarely wanted in a design system. */
+blockquote,
+q {
+    quotes: none;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+    content: none;
+}
+
+/* Creates an explicit stacking context on the app root.
+   Prevents z-index bleed from portals, modals, or tooltips
+   from leaking out unexpectedly. */
+#root {
+    isolation: isolate;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url(./Fonts/Roboto-VariableFont_wdth\,wght.ttf) format('truetype');
+    font-style: normal;
+    font-weight: 100 900;
+}
+
+:root {
+    --paragraph--color: #757575;
+    --selected--color: #2196f3;
+    --nonselected--color: #212121;
+    --roboto--bold: 700;
+    --roboto--regular: 400;
+    --roboto--medium: 500;
+}
+
+.header {
+    height: 80px
+}
+
+.headerNavigation {
+    display: flex;
+    gap: 75px;
+    align-items: center;
+    justify-content: center;
+    padding-left: 215px;
+    padding-right: 215px;
+    padding-bottom: 32px;
+    padding-top: 32px;
+}
+
+.navigationLink {
+
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.14;
+    letter-spacing: 0.02em;
+
+    color: var(--nonselected--color);
+
+    &.navigationLinkCurrent {
+        color: var(--selected--color);
+    }
+
+    &.halfTransparent {
+        gap: 9px;
+    }
+
+}
+
+.halfTransparent {
+    color: #FFFFFF99;
+    mix-blend-mode: difference;
+}
+
+.contactInfoHeader {
+    display: flex;
+    margin-left: 344px;
+    gap: 50px;
+    justify-content: flex-end;
+}
+
+.logoContainer {
+    display: flex;
+    justify-content: flex-start;
+    margin-right: 93px;
+}
+
+.logo {
+
+    height: auto;
+    width: 215px;
+}
+
+
+body {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+
+}
+
+.hat {
+    background-color: #2f303a;
+    width: 100%;
+    ;
+    text-align: center;
+    padding-bottom: 280px;
+    padding-right: 452px;
+    padding-left: 452px;
+    padding-top: 200px;
+}
+
+.title {
+    display: block;
+    font-style: normal;
+    font-weight: 900;
+    font-size: 44px;
+    line-height: 1.36;
+
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+
+    color: #FFFFFF;
+
+
+
+}
+
+.orderService {
+    width: fit-content;
+    box-sizing: border-box;
+    border-radius: 4px;
+    border: none;
+    margin-top: 30px;
+    padding: 10px 32px;
+    font-size: 14px;
+    font-weight: 700;
+    background-color: #2196f3;
+
+    .buttonText {
+        white-space: nowrap;
+        color: #FFFFFF;
+    }
+}
+
+.main {
+    display: block;
+
+
+}
+
+.ourProfile {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 50px;
+}
+
+#workImages,
+#membersImages {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 30px;
+}
+
+
+.ourPros {
+    display: flex;
+    margin-top: 94px;
+    padding-right: 30px;
+    gap: 30px;
+    justify-content: center;
+}
+
+.itemPros {
+    width: 270px;
+    margin-bottom: 94px;
+}
+
+.prosHeader {
+    font-weight: var(--roboto--bold);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.prosParagraph {
+    color: var(--paragraph--color);
+    font-weight: var(--roboto--regular);
+
+}
+
+.ourWork,
+.ourTeam {
+    text-align: center;
+}
+
+.workImage {
+    width: 370px;
+    height: 294px;
+    object-fit: cover;
+}
+
+#membersImages {
+    background-color: #f5f4fa;
+    width: 100%;
+    padding-left: 215px;
+    padding-right: 215px;
+    padding-top: 186px;
+    padding-bottom: 94px;
+    justify-content: center;
+}
+
+.memberImage {
+    width: 270px;
+    height: 260px;
+    object-fit: cover;
+    padding-bottom: 20px;
+}
+
+.imageBox {
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+.imageCaption {
+    color: #212121;
+    font-weight: var(--roboto--medium);
+    font-size: 16px;
+    line-height: normal;
+
+}
+
+.footer {
+    display: flex;
+    align-items: flex-start;
+    background-color: #212121;
+    padding-bottom: 60px;
+    padding-top: 60px;
+    padding-left: 215px;
+    padding-right: 1154px;
+    font-weight: 400;
+
+    .footerParagraph {
+        color: #FFFFFF;
+        font-style: normal;
+
+    }
+}
+
+.contactInfo {
+    margin-top: 20px;
+
+    #footerLogo {
+        margin-bottom: 20px;
+    }
+
+    #footerEmail {
+        margin-top: 9px;
+        margin-bottom: 9px;
+    }
+}
+
+p,
+#footerEmail {
+    line-height: 1.71;
+    font-size: 14px;
+}
